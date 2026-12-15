@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "bonzo_music_player",
+  "version": "${version}",
+  "name": "Bonzo Music Player",
+  "description": "Spotify-style YouTube search launcher with media-key controls.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bonzo.music.BonzoMusicPlayer"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
